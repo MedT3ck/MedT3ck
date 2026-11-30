@@ -24,13 +24,6 @@
 <br />
 
 ---
-
-### Spotify Playing 🎧
-
-[![spotify-github-profile](https://spotify-github-profile.vercel.app/api/view?uid=dw54xyhjdvebwad684nyb8epw&cover_image=true&theme=default)](https://github.com/kittinan/spotify-github-profile)
-
----
-
   <summary> GitHub Stats</summary>
 
   <img align="left" alt="El Ramouz's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=MedT3ck&theme=dark&show_icons=true" />
